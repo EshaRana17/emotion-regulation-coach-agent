@@ -2,6 +2,7 @@
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-0.2-green)
 ![HuggingFace](https://img.shields.io/badge/Emotion-distilRoBERTa-yellow)
+[![AGXmart](https://agxmart.com/badge/agents/emotion-regulation-coach-agent.svg)](https://agxmart.com/agents/emotion-regulation-coach-agent)
 
 LangGraph agent that detects emotional intensity and selects **DBT emotion regulation strategies** based on intensity level. Tracks before/after intensity to measure strategy effectiveness.
 
